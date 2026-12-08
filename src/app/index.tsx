@@ -1,14 +1,16 @@
 import { View, Text, StyleSheet, TouchableOpacity, Image } from 'react-native';
 import { useRouter } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { Stack } from 'expo-router';
 
 export default function WelcomeScreen() {
   const router = useRouter(); // Herramienta para navegar entre pantallas
 
   return (
     <View style={styles.container}>
+      <Stack.Screen options={{ headerShown: false }} />
       <StatusBar style="dark" />
-      
+           
       {/* Aquí iría un logo o imagen. Dejé un espacio por si luego quieres poner una */}
       <View style={styles.imageContainer}>
         <Text style={{ fontSize: 80 }}>🚀</Text> 

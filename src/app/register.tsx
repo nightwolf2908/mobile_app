@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, Alert } from 'react-native';
 import { useRouter } from 'expo-router';
 import { supabase } from '../supabase'; // Asegúrate de que la ruta sea correcta
+import { Stack } from 'expo-router';
 
 export default function RegisterScreen() {
   const [email, setEmail] = useState('');
@@ -48,7 +49,7 @@ export default function RegisterScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Crear Cuenta</Text>
-
+      <Stack.Screen options={{ headerShown: false }} />
       <TextInput
         style={styles.input}
         placeholder="Correo electrónico"
